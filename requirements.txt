@@ -1,0 +1,13 @@
+# Runtime dependencies
+# TODO: pin versions once implementation begins.
+fastapi
+uvicorn[standard]
+httpx
+pydantic
+python-dotenv
+requests
+
+# Test dependencies
+pytest
+pytest-asyncio
+respx
